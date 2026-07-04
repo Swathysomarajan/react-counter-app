@@ -5,7 +5,7 @@ export default function App() {
 	const prevRef= useRef(null);
 // TODO 2: Use useEffect (dependency [count]) to set prevRef.current = count. 
 // Because effects run AFTER render, prevRef.current will still hold the value from the previous render while the component renders. 
-	useEffect(()=>{prevRef.current=count},[count])
+	useEffect(()=>{prevRef.current=count},[count]);
 return ( 
 	<div style={styles.card}> 
 	<p style={styles.line}>Now: <strong>{count}</strong></p> 
